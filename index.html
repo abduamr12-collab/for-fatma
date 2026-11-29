@@ -3,25 +3,84 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>عشان بطتي</title>
+<title>عشان بطتي ❤️</title>
 <style>
-body{margin:0;font-family:Arial;background:#fff0f5;text-align:center;color:#5b2a3a}
-.hero{padding:70px 20px;background:linear-gradient(#ff8fab,#ff4d6d);color:white}
-.hero h1{font-size:42px}
-button{padding:15px 28px;border:none;border-radius:30px;background:#ff4d6d;color:white;font-size:18px;cursor:pointer;margin:10px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#fff0f5;text-align:center;color:#5b2a3a;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#ff8fab,#ff4d6d,#c9184a);color:white;padding:20px;position:relative}
+.hero h1{font-size:52px;margin:10px 0}
+.hero p{font-size:22px;line-height:1.7;max-width:600px}
+button{padding:16px 30px;border:none;border-radius:50px;background:#ff4d6d;color:white;font-size:19px;cursor:pointer;margin:10px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
 button.white{background:white;color:#ff4d6d}
-.card{background:white;margin:20px;padding:25px;border-radius:25px;box-shadow:0 5px 20px rgba(0,0,0,0.08);line-height:1.9;font-size:18px}
-.card h2{color:#ff4d6d}
+.card{background:white;margin:25px auto;padding:30px 22px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.08);max-width:650px;line-height:2;font-size:19px}
+.card h2{color:#ff4d6d;font-size:28px;margin-top:0}
+.big{font-size:70px}
+.heart-float{position:fixed;top:-20px;animation:fall linear infinite;z-index:999;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.beat{animation:beat 1s infinite;display:inline-block}
+.love-grid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.love-grid span{background:#ffe5ec;padding:12px 18px;border-radius:20px;font-size:17px}
+input{padding:14px;border:2px solid #ffb3c1;border-radius:20px;width:90%;max-width:400px;font-size:18px;text-align:center}
 </style>
 </head>
 <body>
+
 <div class="hero">
-<h1>يا بطتي ❤️</h1>
-<p>عملتلك الموقع ده بايدي، عشان تعرفي انا بحبك قد ايه</p>
-<button class="white" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">افتحي قلبي</button>
+<div class="big beat">❤️</div>
+<h1>يا بطتي</h1>
+<p>انا عملت الموقع ده كله بايدي، عشان مفيش كلام في الشات هيعرف يوصلك انا بحبك قد ايه</p>
+<p>انزلي تحت واقريه كله للآخر، اوعدك مش هتندمي</p>
+<button class="white" onclick="document.getElementById('sorry').scrollIntoView({behavior:'smooth'})">انزلي تحت يا بطتي 👇</button>
 </div>
-<div class="card" id="story">
-<h2>سوء الفهم ده</h2>
-<p>قبل اي حاجة، انا عارف انك زعلانة، وحقك تزعلي، لو انا مكانك كنت هزعل اكتر من كده.</p>
-<p>بس اسمعيني للآخر، عشان اللي حصل مش زي ما انتي فاهمة خالص.</p>
-<p>في بنت بعتتلي، وانا والله العظيم كنت مفكرها انتي. انا وانتي يا فاطمة مفيش بينا حدود، احنا بنبعت لبعض اي حاجة من غير
+
+<div class="card" id="sorry">
+<div class="big">🥺❤️</div>
+<h2>انا آسف يا فاطمة</h2>
+<p>انا عارف انك زعلانة مني زعلة وحشة اوي، وحقك تزعلي.</p>
+<p>انا اكتر حاجة بتوجعني في الدنيا اني اشوفك زعلانة مني، عشان انتي مش اي حد، انتي حبيبتي و بطتي و كل حاجة حلوة في حياتي.</p>
+<p>انا مش جاي اقولك متزعليش، انا جاي اقولك حقك عليا، وانا آسف من كل قلبي.</p>
+<p>لو اقدر اجي احضنك دلوقتي واقولك متزعليش كنت عملت كده، بس البعد هو اللي مخليني اعملك الموقع ده.</p>
+</div>
+
+<div class="card">
+<h2>ايه اللي حصل بقى؟ اسمعيني</h2>
+<p>في بنت بعتتلي، وانا والله العظيم كنت مفكرها انتي.</p>
+<p>انا وانتي يا فاطمة مفيش بينا حدود خالص، احنا بنبعت لبعض اي حاجة من غير ما نفكر، فانا اتعاملت على اساس انها انتي.</p>
+<p>انا عمري ما بصيت لواحدة غيرك ولا هبص، انتي مش زي اي بنت عندي، انتي غير الكل.</p>
+<p>انا بحبك بجد وبعشقك وبثق فيكي ثقة عمري ما وثقتها في حد في حياتي.</p>
+<p>ورغم ان كل واحد فينا في محافظة مختلفة، ورغم البعد ده كله، انا لسه مخلص ليكي والله، وقلبي معاكي انتي بس، ومش هيروح لحد غيرك ابدا.</p>
+<p><b>انا مش بقول كده عشان ابرر، انا بقول كده عشان تطمني. انتي بطتي وحبيبتي وكل حاجة ليا.</b></p>
+</div>
+
+<div class="card">
+<h2>ليه بحبك؟ ❤️</h2>
+<div class="love-grid">
+<span>ضحكتك 🥰</span><span>طيبتك 💖</span><span>حنيتك 🫂</span><span>غيرتك عليا 😍</span><span>خوفك عليا 🥺</span><span>انك انتي فاطمة ✨</span>
+</div>
+<p>لو قعدت اعد ليه بحبك، مش هخلص، انتي كل حاجة حلوة.</p>
+</div>
+
+<div class="card">
+<h2>العبي معايا شوية 🎮</h2>
+<p>دوسي على كل زرار:</p>
+<button onclick="alert('طب حضن؟ 🫂 انا محتاج حضنك والله')">دوسي لو زعلانة 🥺</button><br>
+<button onclick="alert('انا بحبك اكتر من امبارح، وبكرة هحبك اكتر ❤️')">دوسي لو لسه زعلانة 😢</button><br>
+<button onclick="alert('احلى خبر سمعته في حياتي، كنت عارف ان قلبك طيب يا بطتي ❤️')">دوسي لو سامحتيني 🥰</button>
+<p>اكتبي اسمي هنا وشوفي هيطلعلك ايه:</p>
+<input id="n" placeholder="اكتبي عبدو هنا">
+<br><button onclick="if(document.getElementById('n').value.trim()==''){alert('اكتبي اسمي طيب 🥺')}else{alert('بحبك يا بطتي، وبحب اسمك لما بتقوليه ❤️')}">دوسي بعد ما تكتبي</button>
+</div>
+
+<div class="card">
+<h2>وعد مني ليكي</h2>
+<p>اوعدك مش هسيبك تنامي زعلانة مني تاني.</p>
+<p>اوعدك هسمعك للآخر قبل ما احكم على اي حاجة.</p>
+<p>اوعدك افضل مخلص ليكي، مهما بعدنا، مهما حصل.</p>
+<p>انتي اهم حاجة في حياتي، ومش هسيبك.</p>
+</div>
+
+<div class="card">
+<div class="big beat">❤️</div>
+<h2>سامحتيني يا بطتي؟</h2>
+<button style="font-size:22px;padding:20px 40px" onclick="document.body.innerHTML='<div style=text-align:center;padding
